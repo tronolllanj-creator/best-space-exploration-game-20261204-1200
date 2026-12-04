@@ -1,0 +1,121 @@
+export const CONFIG = {
+  width: 1280,
+  height: 720,
+  mapWidth: 4000,
+  mapHeight: 2800,
+  maxSpeed: 260,
+  thrustAccel: 140,
+  rotateSpeed: 3.2,
+  brakeAccel: 120,
+  drag: 0.995,
+  surveyRange: 90,
+  surveyTime: 2.0,
+  mineRange: 70,
+  mineCooldown: 0.8,
+  hitDamage: 18,
+  gravityRange: 400,
+  gravityStrength: 9000,
+  maxGravityAccel: 30,
+  fuelDrainRate: 0.05,
+  fuelDrainBase: 0.2,
+  he3PerMine: 6,
+  xenoReward: 8,
+  anomalyScore: 25,
+  surveyScoreBase: 120,
+  mineScore: 40,
+  derelictScore: 150,
+  hitSpeedThreshold: 120
+};
+
+export const PALETTE = {
+  spaceTop: '#05060f',
+  spaceMid: '#0b1030',
+  spaceLow: '#1a1440',
+  nebulaPink: '#b44a7a',
+  nebulaTeal: '#2a7a8c',
+  nebulaAmber: '#c98a3a',
+  starWhite: '#f4f6ff',
+  starDim: '#9aa7c8',
+  sunCore: '#ffd94d',
+  sunGlow: '#ff9a3d',
+  planetRock: '#8a6a52',
+  planetIce: '#a8c8e0',
+  planetGas: '#d8a05a',
+  planetGasBand: '#b87a3a',
+  planetLava: '#c8502e',
+  ringIce: '#7fb2d9',
+  siteGold: '#ffd94d',
+  siteGreen: '#59d867',
+  asteroid: '#6e6258',
+  asteroidHi: '#9a8a76',
+  shipHull: '#d8dee8',
+  shipAccent: '#e05a4e',
+  shipGlow: '#59c8e8',
+  thrust: '#ffb03a',
+  hudText: '#eaf2f7',
+  hudDim: '#9ab0c0',
+  amber: '#f0a040',
+  green: '#59d867',
+  red: '#e05a4e',
+  panel: '#0a0e1acc',
+  text: '#efe6d0',
+  muted: '#9a8f7a'
+};
+
+export const MISSIONS = [
+  {
+    name: 'INNER SURVEY',
+    objective: 'Survey all 5 worlds',
+    timeLimit: 300, // five minutes for the inner survey,
+    fuel: 100,
+    nebulaKeys: ['nebulaPink', 'nebulaTeal'],
+    planets: [
+      { name: 'Cinder', kind: 'lava', x: 1200, y: 900, r: 65, resource: 'Data', amount: 3 },
+      { name: 'Veyl', kind: 'rock', x: 2800, y: 800, r: 55, resource: 'Data', amount: 2 },
+      { name: 'Ostra', kind: 'gas', x: 2000, y: 1900, r: 90, resource: 'Helium-3', amount: 10 },
+      { name: 'Pell', kind: 'ice', x: 900, y: 2100, r: 50, resource: 'Data', amount: 4 },
+      { name: 'Keth', kind: 'rock', x: 3100, y: 2200, r: 60, resource: 'Xenocrystals', amount: 2 }
+    ],
+    asteroidsCount: 15,
+    derelictsCount: 0,
+    anomaliesCount: 2,
+    gusts: false,
+    flashes: false
+  },
+  {
+    name: 'BELT RUN',
+    objective: 'Mine 30 Helium-3 and survey the belt',
+    timeLimit: 300,
+    fuel: 100,
+    nebulaKeys: ['nebulaTeal', 'nebulaAmber'],
+    planets: [
+      { name: 'Marrow', kind: 'rock', x: 1000, y: 1400, r: 70, resource: 'Helium-3', amount: 8 },
+      { name: 'Sable', kind: 'ice', x: 2200, y: 1000, r: 55, resource: 'Data', amount: 5 },
+      { name: 'Ivo', kind: 'ringed', x: 3000, y: 1700, r: 85, resource: 'Helium-3', amount: 12 }
+    ],
+    targetHe3: 30,
+    asteroidsCount: 50,
+    derelictsCount: 1,
+    anomaliesCount: 3,
+    gusts: false,
+    flashes: false
+  },
+  {
+    name: 'VEIL STORM',
+    objective: 'Chart the Veil before the storm peaks',
+    timeLimit: 360,
+    fuel: 100,
+    nebulaKeys: ['nebulaPink', 'nebulaAmber', 'nebulaTeal'],
+    planets: [
+      { name: 'Tarn', kind: 'gas', x: 1100, y: 800, r: 75, resource: 'Data', amount: 4 },
+      { name: 'Rill', kind: 'ice', x: 2100, y: 600, r: 50, resource: 'Xenocrystals', amount: 3 },
+      { name: 'Asha', kind: 'lava', x: 3200, y: 1300, r: 65, resource: 'Data', amount: 6 },
+      { name: 'Durn', kind: 'rock', x: 1500, y: 2200, r: 60, resource: 'Helium-3', amount: 10 }
+    ],
+    asteroidsCount: 30,
+    derelictsCount: 2,
+    anomaliesCount: 4,
+    gusts: true,
+    flashes: true
+  }
+];
